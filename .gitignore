@@ -3,3 +3,4 @@ config.env
 telegram.env
 known_alerts.txt
 *.bak-*
+local.md

@@ -23,6 +23,8 @@ description: >-
 
 状态（已见消息 id、机器人私聊 id、stderr）在 `~/.local/state/lark-watch/`。可选配置见 `config.example.env`。
 
+**本机补充规则**：同目录有 `local.md`（不进 git，放公司 / 团队相关的具体口径）就在启动时先读一遍，和本文件冲突时以 `local.md` 为准。
+
 ## 启动
 
 1. **防睡眠**：建议用一个 launchd 用户服务托管 `caffeinate -i -s`（如 `com.$(whoami).lark-watch-caffeinate`，开机自启、挂了自动拉起），会话里就不用再起；`launchctl print gui/$(id -u)/com.$(whoami).lark-watch-caffeinate` 确认在跑。不盯了想让电脑能睡：`launchctl bootout gui/$(id -u)/com.$(whoami).lark-watch-caffeinate`。没配这个服务就在会话里后台跑 `caffeinate -i -s`。提醒用户插电、别合盖。
