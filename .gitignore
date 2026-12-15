@@ -1,0 +1,5 @@
+config.env
+.DS_Store
+telegram.env
+known_alerts.txt
+*.bak-*
